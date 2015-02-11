@@ -7,7 +7,9 @@ Para el día de hoy tenemos los siguientes puntos a tratar:
 
 [Asistencia completa al evento]
 
-
+## Notas
+- ¿Utilizar una Hash para transformar GIFT a JSON? (Clave: "valor")
+- Parser XML
 
 #### Autor
 Iñigo Llaneza Aller
