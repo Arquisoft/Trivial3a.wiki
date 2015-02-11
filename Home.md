@@ -5,3 +5,7 @@
 ### Actas de reuniones
 
 * [Acta 11 de Febrero de 2015](https://github.com/Arquisoft/Trivial3a/wiki/Acta-11-de-Febrero-de-2015)
+
+
+#### Autor
+Iñigo Llaneza Aller
