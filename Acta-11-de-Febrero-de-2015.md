@@ -6,3 +6,8 @@ Para el día de hoy tenemos los siguientes puntos a tratar:
  * Organización del equipo
 
 [Asistencia completa al evento]
+
+
+
+### Autor
+Iñigo Llaneza Aller
