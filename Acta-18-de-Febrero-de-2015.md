@@ -2,8 +2,18 @@
 
 Para el día de hoy tenemos los siguientes puntos a tratar:
 
+ * Dudas
  * Organización de la Arquitectura
  * Organización de Tareas
+
+
+## Dudas
+ * ¿Formato fijo otorgado por el cliente?
+ * ¿Aplicación Multiusuario?
+ * ¿Claves en el archivo o claves en el ID de pregunta?
+
+
+
 
 [Asistencia completa al evento]
 
