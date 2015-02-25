@@ -3,8 +3,9 @@
 Para el día de hoy tenemos los siguientes puntos a tratar:
 
  * Dudas
- * Organización de la Arquitectura (Diagramas
-
+ * Organización de la Arquitectura (Diagramas)
+ * Decidido el diagrama de clases
+ * Decidida asignación de tareas
 
 ## Dudas
 
