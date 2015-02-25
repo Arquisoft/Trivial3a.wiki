@@ -7,6 +7,11 @@ Para el día de hoy tenemos los siguientes puntos a tratar:
  * Decidido el diagrama de clases
  * Decidida asignación de tareas
 
+Consideraciones:
+* Tener en cuenta el estilo del código
+* Meter pruebas unitarias integradas con MAVEN
+* Documentación javadoc (manuales)
+
 ## Dudas
 
 
