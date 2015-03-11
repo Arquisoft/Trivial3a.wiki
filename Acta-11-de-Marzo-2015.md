@@ -11,9 +11,9 @@ Consideraciones:
 ## Dudas
 
 · Consultas sobre Maven a resolver con el tutor
-
-
-
+· Quitar los acentos del tipo "sostén"
+· Repartir tareas para el segundo entregable.
+· Nuevo lote de preguntas
 
 
 [Asistencia completa al evento]
