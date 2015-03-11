@@ -6,8 +6,11 @@ Para el día de hoy tenemos los siguientes puntos a tratar:
 
 Consideraciones:
 
+· Distribución de trabajo
 
 ## Dudas
+
+· Consultas sobre Maven a resolver con el tutor
 
 
 
