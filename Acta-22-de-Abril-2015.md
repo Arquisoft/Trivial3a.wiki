@@ -14,7 +14,9 @@ Consideraciones:
 
 ## Notas en Claro
 · Realizar diagrama BPM
+
 · Documentación (Manual de usuario y sistema)
+
 · Distribución del trabajo en grupos de dos
 
 
